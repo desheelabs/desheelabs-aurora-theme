@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DesheeLabs Aurora — CSS Preview</title>
+<style id="theme-css">
+/*THEME_CSS*/
+</style>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:var(--background-primary);color:var(--text-normal);font-family:var(--font-interface-theme);font-size:15px;line-height:1.55}
+.page{display:grid;grid-template-rows:66px 1fr;min-height:100vh}
+.topbar{display:flex;gap:12px;align-items:center;padding:0 30px;background:var(--background-secondary);border-bottom:1px solid var(--background-modifier-border)}
+.brand-mark{width:38px;height:38px;background:var(--interactive-accent);color:var(--text-on-accent);display:grid;place-items:center;border-radius:11px;font-size:25px;font-weight:bold}
+.brand{font-size:19px;font-weight:700;letter-spacing:-.025em}
+.sub{font-size:11px;color:var(--text-muted)}
+.spacer{flex:1}
+.mode-button{background:var(--interactive-normal);border:1px solid var(--background-modifier-border);color:var(--text-normal);border-radius:var(--button-radius);padding:8px 15px;cursor:pointer;font-size:13px}
+.mode-button[aria-pressed=true]{background:var(--interactive-accent);color:var(--text-on-accent);border-color:var(--interactive-accent)}
+.main{display:grid;grid-template-columns:245px 1fr;min-width:0}
+.side{padding:26px 22px;background:var(--background-secondary);border-right:1px solid var(--background-modifier-border);display:flex;flex-direction:column;gap:28px}
+.side h3{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--text-muted);font-weight:650;margin:0 0 12px}
+.side .item{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:var(--nav-item-radius);font-size:13px;color:var(--nav-item-color);margin:3px 0}
+.side .item.current{background:var(--nav-item-background-active);color:var(--nav-item-color-active);box-shadow:inset 3px 0 var(--interactive-accent);font-weight:600}
+.side .item:before{content:"";width:10px;height:12px;border:1.5px solid currentColor;border-radius:2px}
+.swatch{display:flex;align-items:center;gap:8px;color:var(--text-muted);font-size:12px;margin:10px 0}
+.swatch i{width:23px;height:23px;border-radius:6px;background:var(--swatch);border:1px solid var(--background-modifier-border)}
+.footnote{margin-top:auto;font-size:11px;color:var(--text-muted);line-height:1.65}
+.content{display:grid;grid-template-columns:minmax(0,1fr);padding:28px 48px 30px;min-width:0}
+.markdown-rendered{max-width:var(--file-line-width);width:100%;margin:auto;font-family:var(--font-text-theme);line-height:var(--line-height-normal)}
+.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--text-muted);font-weight:650;margin-bottom:5px}
+.markdown-rendered h1{font-size:var(--h1-size);color:var(--h1-color);font-weight:var(--h1-weight);line-height:var(--h1-line-height);margin:0 0 10px;letter-spacing:-.035em}
+.markdown-rendered h2{font-size:var(--h2-size);color:var(--h2-color);font-weight:var(--h2-weight);margin:12px 0 8px;line-height:1.3}
+.markdown-rendered h3{font-size:var(--h3-size);color:var(--h3-color);margin:8px 0 6px}
+.markdown-rendered p{margin:6px 0 12px}
+.markdown-rendered .lead{font-size:14px;color:var(--text-muted)}
+.markdown-rendered a{color:var(--link-color)}
+.markdown-rendered code{font-family:var(--font-monospace-theme);font-size:var(--code-size);background:var(--code-background);color:var(--code-normal)}
+.markdown-rendered pre{background:var(--code-background);margin:9px 0;overflow:auto;color:var(--code-normal)}
+.markdown-rendered pre code{padding:0;background:none}
+.keyword{color:var(--code-keyword)}.str{color:var(--code-string)}.comment{color:var(--code-comment)}
+.inline-tag{background:var(--tag-background);border:1px solid var(--tag-border-color);color:var(--tag-color);border-radius:var(--tag-radius);padding:3px 9px;font-size:12px}
+.tags{display:flex;gap:5px;flex-wrap:wrap;margin:12px 0 15px}
+.sample-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.task{display:flex;gap:6px;align-items:center;font-size:13px;margin:5px 0}
+.task input{accent-color:var(--checkbox-color)}
+.callout{--callout-color:var(--color-cyan-rgb);background:var(--background-primary-alt);padding:var(--callout-padding);margin:12px 0}
+.callout strong{color:var(--h3-color)}
+.callout div{font-size:13px;color:var(--text-muted)}
+table{width:100%;font-size:12px;border:1px solid var(--table-border-color);border-radius:var(--radius-m);overflow:hidden}
+th,td{padding:7px 9px;text-align:left;border-bottom:1px solid var(--table-border-color)}
+tr:last-child td{border-bottom:none}
+th{background:var(--table-header-background);color:var(--table-header-color)}
+tbody tr:nth-child(even){background:var(--table-row-alt-background)}
+.notice{color:var(--text-muted);font-size:11px;margin-top:12px;border-top:1px solid var(--background-modifier-border);padding-top:9px}
+@media(max-width:700px){.main{grid-template-columns:1fr}.side{display:none}.content{padding:22px 18px}.sample-grid{grid-template-columns:1fr;gap:5px}.topbar{padding:0 14px;gap:6px}.brand{font-size:16px}.mode-button{padding:8px 10px}.sub{display:none}}
+</style>
+</head>
+<body class="theme-dark">
+<div class="page">
+<header class="topbar">
+  <div class="brand-mark">✦</div>
+  <div><div class="brand">DesheeLabs Aurora</div><div class="sub">THEME CSS PREVIEW · VERSION 0.1.0</div></div>
+  <div class="spacer"></div>
+  <button class="mode-button" id="night" aria-pressed="true">Night</button>
+  <button class="mode-button" id="day" aria-pressed="false">Day</button>
+</header>
+<div class="main">
+  <aside class="side">
+    <div><h3>Sample collection</h3><div class="item current">Workspace notes</div><div class="item">Project checklist</div><div class="item">Code reference</div><div class="item">Daily journal</div></div>
+    <div><h3>Theme palette</h3><div class="swatch"><i style="--swatch:var(--text-accent)"></i>Emerald accent</div><div class="swatch"><i style="--swatch:var(--h2-color)"></i>Violet headings</div><div class="swatch"><i style="--swatch:var(--h3-color)"></i>Glacial blue links</div><div class="swatch"><i style="--swatch:var(--background-primary)"></i>Primary surface</div></div>
+    <div class="footnote">MIT licensed<br>Offline CSS theme<br>Representative browser preview</div>
+  </aside>
+  <main class="content">
+    <article class="markdown-rendered">
+      <div class="kicker">Aurora / Sample document</div>
+      <h1>Make room for your ideas.</h1>
+      <p class="lead">Calm surfaces, clear contrast, and a pastel accent hierarchy for everyday notes.</p>
+      <div class="tags"><span class="inline-tag">#workspace</span><span class="inline-tag">#development</span><span class="inline-tag">#ideas</span></div>
+      <div class="sample-grid">
+        <section>
+          <h2>Project checklist</h2>
+          <label class="task"><input type="checkbox" checked> Define the scope</label>
+          <label class="task"><input type="checkbox" checked> Document the design</label>
+          <label class="task"><input type="checkbox"> Review the release</label>
+          <div class="callout"><strong>Quick note</strong><div>Keep important context close to your work. Use <a href="#code">links</a> to connect your ideas.</div></div>
+          <h3>Milestones</h3>
+          <table><thead><tr><th>Phase</th><th>Status</th></tr></thead><tbody><tr><td>Design</td><td>Complete</td></tr><tr><td>Review</td><td>In progress</td></tr></tbody></table>
+        </section>
+        <section id="code">
+          <h2>Code reference</h2>
+          <p class="lead">Readable monospace, muted comments and syntax accents.</p>
+          <pre><code><span class="comment">// Aurora sample</span>
+<span class="keyword">const</span> project = {
+  name: <span class="str">"Aurora"</span>,
+  mode: <span class="str">"focus"</span>,
+  ready: <span class="keyword">true</span>
+};</code></pre>
+          <blockquote>“Take notes that stay useful.”</blockquote>
+          <p>Inline code: <code>npm run build</code></p>
+        </section>
+      </div>
+      <div class="notice">This browser sample applies the exact theme CSS variables and representative Markdown styling; it is not a screenshot of the Obsidian application.</div>
+    </article>
+  </main>
+</div>
+</div>
+<script>
+const modes=[["night","theme-dark"],["day","theme-light"]];
+for(const [id,mode] of modes) document.getElementById(id).addEventListener("click",()=>{
+  document.body.classList.remove("theme-dark","theme-light");document.body.classList.add(mode);
+  for(const [button,cls] of modes) document.getElementById(button).setAttribute("aria-pressed",String(mode===cls));
+});
+</script>
+</body>
+</html>
